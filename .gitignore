@@ -1,6 +1,7 @@
 # Local research history and original large inputs
 /archive/
 /data/raw/
+/results/user_profile_eda/user_profiles_all.csv
 
 # Credentials and existing local environment
 /keys/
